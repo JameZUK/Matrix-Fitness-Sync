@@ -1,7 +1,8 @@
 name: Matrix Workout Data Addon
 version: "3.05"
 slug: workout_data
-description: Exposes workout data via REST API for Home Assistant.
+description: "Deprecated: exposes Matrix workout data via a REST API for Home Assistant. No longer maintained."
+stage: deprecated
 startup: services
 init: false
 arch:
