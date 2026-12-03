@@ -1,4 +1,4 @@
 name: Matrix-Fitness-Sync
 url: 'https://github.com/JameZUK/Matrix-Fitness-Sync'
-description: 'An addon that syncs matri fitness data to home assistant'
+description: 'Deprecated: an add-on that synced Matrix fitness data to Home Assistant. No longer maintained.'
 maintainer: James Muller <awesome@example.com>

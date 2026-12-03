@@ -1,5 +1,11 @@
-
 # Matrix-Fitness-Sync Home Assistant Add-on
+
+> [!WARNING]
+> **Deprecated (December 2026).** This add-on is no longer maintained and I no longer use it.
+> It depends on Matrix's cloud service, and my own treadmill now talks to Home Assistant locally instead.
+>
+> **Still using it?** Please [open an issue](https://github.com/JameZUK/Matrix-Fitness-Sync/issues/new)
+> and let me know, so I can decide what to do with the repository.
 
 Matrix-Fitness-Sync is a Home Assistant add-on designed to sync fitness data from Matrix fitness equipment (e.g., treadmills, bikes) to Home Assistant. The add-on collects workout data and exposes it through a REST API, allowing easy integration with Home Assistant sensors to monitor your workouts directly from the Home Assistant dashboard.
 
